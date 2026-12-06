@@ -98,6 +98,6 @@ I've won **11 hackathons**, including Unleash LLM 2.0 (2nd place), the CDSL Idea
 
 I also placed #2 of 200+ teams in the SIH 2026 internal round, top 3 at Hack-E-Awadh and runner-up at GitHub Dev Days Lucknow, and I was a regional finalist at AMD Slingshot.
 
-<img src="assets/footer.jpg" alt="" width="100%">
+<img src="assets/footer.jpg" alt="Palm trees along a beach boulevard at sunset." width="100%">
 
 <p align="center"><a href="https://ggshikhar.xyz">ggshikhar.xyz</a> · <a href="https://www.linkedin.com/in/shikharshahi/">LinkedIn</a></p>
