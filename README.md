@@ -53,6 +53,8 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
 
 ## 🔫 Loadout
 
+<img src="assets/boat.jpg" alt="Shikhar driving a white speedboat across the sea, in a game-art style." width="300" align="right">
+
 <table>
   <tr>
     <td align="center"><img src="assets/s-python-v3.png" alt="" width="96"><br><b>Python</b></td>
@@ -67,6 +69,8 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
     <td align="center"><img src="assets/s-product-v3.png" alt="" width="96"><br><b>PRDs + roadmaps</b></td>
   </tr>
 </table>
+
+<br clear="right">
 
 <img src="assets/divider-palms.jpg" alt="" width="100%">
 
