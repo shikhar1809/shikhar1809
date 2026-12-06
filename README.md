@@ -1,4 +1,4 @@
-<a href="https://ggshikhar.xyz"><img src="assets/banner.jpg" alt="Shikhar Shahi, AI Product Engineer: an illustrated portrait over a sunset beach boulevard." width="100%"></a>
+<a href="https://ggshikhar.xyz"><img src="assets/banner-v2.jpg" alt="Shikhar Shahi, AI Product Engineer: an illustrated portrait over a sunset beach boulevard." width="100%"></a>
 
 <img src="assets/blimp.svg" alt="An airship reading Shikhar Shahi, with a banner saying AI Product Engineer, drifting across the sky." width="100%">
 
@@ -10,7 +10,7 @@
   <a href="https://ggshikhar.xyz/myroadmap"><img src="https://img.shields.io/badge/My_Roadmap-FF4F8B?style=for-the-badge" alt="My roadmap"></a>
 </p>
 
-<img src="assets/hud.jpg" alt="Game HUD: 11 hackathon wins, wanted level at five stars." width="100%">
+<img src="assets/hud-v2.jpg" alt="Game HUD: 11 hackathon wins, wanted level at five stars." width="100%">
 
 I build AI products end to end, and I'm going deep on backend: Python, SQL, FastAPI and evals. I study Data Science at AKTU, Lucknow, and I've won 11 hackathons with my team, Afterburners.
 
@@ -18,7 +18,7 @@ I build AI products end to end, and I'm going deep on backend: Python, SQL, Fast
 
 ## 🎬 Backstory
 
-<img src="assets/backstory.jpg" alt="Shikhar riding in the open door of a blue-and-white helicopter over a sunny coastal city, in a game-art style." width="45%" align="right">
+<img src="assets/backstory-v2.jpg" alt="Shikhar riding in the open door of a blue-and-white helicopter over a sunny coastal city, in a game-art style." width="45%" align="right">
 
 My mother nearly had a cardiac arrest. We called an ambulance, and it never came. A neighbour who happened to be home, and my father driving her to hospital himself, saved her. After that, building stopped being a hobby. I wanted to make things that work when it counts, and that became EmergencyOS.
 
@@ -40,7 +40,7 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
 
 ## 📟 Current mission
 
-<img src="assets/portrait.jpg" alt="Shikhar sitting on a rock under a starry sky with a rifle and stacks of cash, in a game-art style." width="260" align="right">
+<img src="assets/portrait-v2.jpg" alt="Shikhar sitting on a rock under a starry sky with a rifle and stacks of cash, in a game-art style." width="260" align="right">
 
 - **Young Innovator in Residence × Microsoft** at 1M1B
 - **Organizer, GDG On Campus SRMCEM**, a developer community of 2,500+ members
@@ -55,16 +55,16 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
 
 <table>
   <tr>
-    <td align="center"><img src="assets/s-python.jpg" alt="" width="96"><br><b>Python</b></td>
-    <td align="center"><img src="assets/s-sql.jpg" alt="" width="96"><br><b>SQL + PostgreSQL</b></td>
-    <td align="center"><img src="assets/s-fastapi.jpg" alt="" width="96"><br><b>FastAPI</b></td>
-    <td align="center"><img src="assets/s-evals.jpg" alt="" width="96"><br><b>LLM evals</b></td>
+    <td align="center"><img src="assets/s-python-v2.jpg" alt="" width="96"><br><b>Python</b></td>
+    <td align="center"><img src="assets/s-sql-v2.jpg" alt="" width="96"><br><b>SQL + PostgreSQL</b></td>
+    <td align="center"><img src="assets/s-fastapi-v2.jpg" alt="" width="96"><br><b>FastAPI</b></td>
+    <td align="center"><img src="assets/s-evals-v2.jpg" alt="" width="96"><br><b>LLM evals</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/s-guardrails.jpg" alt="" width="96"><br><b>Guardrails</b></td>
-    <td align="center"><img src="assets/s-llm.jpg" alt="" width="96"><br><b>Gemini + Groq</b></td>
-    <td align="center"><img src="assets/s-react.jpg" alt="" width="96"><br><b>React + TypeScript</b></td>
-    <td align="center"><img src="assets/s-product.jpg" alt="" width="96"><br><b>PRDs + roadmaps</b></td>
+    <td align="center"><img src="assets/s-guardrails-v2.jpg" alt="" width="96"><br><b>Guardrails</b></td>
+    <td align="center"><img src="assets/s-llm-v2.jpg" alt="" width="96"><br><b>Gemini + Groq</b></td>
+    <td align="center"><img src="assets/s-react-v2.jpg" alt="" width="96"><br><b>React + TypeScript</b></td>
+    <td align="center"><img src="assets/s-product-v2.jpg" alt="" width="96"><br><b>PRDs + roadmaps</b></td>
   </tr>
 </table>
 
@@ -73,12 +73,12 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
 ## 🌴 Missions complete
 
 <p>
-  <a href="https://urbanos.web.app"><img src="assets/p-urbanos.jpg" alt="UrbanOS: 2nd place at Unleash LLM 2.0. Civic AI triage on WhatsApp." width="32%"></a>
-  <a href="https://parcha.web.app"><img src="assets/p-parcha.jpg" alt="Parcha: award at Spark-O-Fest 2.0. Family medicine-strip checks." width="32%"></a>
-  <a href="https://metafor-aviniya.web.app"><img src="assets/p-metafor.jpg" alt="MetaFOR: won Avinya 2K26 at IIT Kanpur. Hindi and Hinglish AI tutor." width="32%"></a>
-  <a href="https://deetwin.web.app"><img src="assets/p-deetwin.jpg" alt="Deetwin: CDSL Reimagine 2.0. A demat account as a world you know." width="32%"></a>
-  <a href="https://focusoslive.web.app"><img src="assets/p-focusos.jpg" alt="FocusOS: an offline Windows focus app." width="32%"></a>
-  <a href="https://swachhos.vercel.app"><img src="assets/p-swachhos.jpg" alt="SwachhOS: ranked 2nd in the 1M1B × Microsoft internship batch." width="32%"></a>
+  <a href="https://urbanos.web.app"><img src="assets/p-urbanos-v2.jpg" alt="UrbanOS: 2nd place at Unleash LLM 2.0. Civic AI triage on WhatsApp." width="32%"></a>
+  <a href="https://parcha.web.app"><img src="assets/p-parcha-v2.jpg" alt="Parcha: award at Spark-O-Fest 2.0. Family medicine-strip checks." width="32%"></a>
+  <a href="https://metafor-aviniya.web.app"><img src="assets/p-metafor-v2.jpg" alt="MetaFOR: won Avinya 2K26 at IIT Kanpur. Hindi and Hinglish AI tutor." width="32%"></a>
+  <a href="https://deetwin.web.app"><img src="assets/p-deetwin-v2.jpg" alt="Deetwin: CDSL Reimagine 2.0. A demat account as a world you know." width="32%"></a>
+  <a href="https://focusoslive.web.app"><img src="assets/p-focusos-v2.jpg" alt="FocusOS: an offline Windows focus app." width="32%"></a>
+  <a href="https://swachhos.vercel.app"><img src="assets/p-swachhos-v2.jpg" alt="SwachhOS: ranked 2nd in the 1M1B × Microsoft internship batch." width="32%"></a>
 </p>
 
 | Mission | What it does | Reward |
@@ -100,6 +100,6 @@ I've won **11 hackathons**, including Unleash LLM 2.0 (2nd place), the CDSL Idea
 
 I also placed #2 of 200+ teams in the SIH 2026 internal round, top 3 at Hack-E-Awadh and runner-up at GitHub Dev Days Lucknow, and I was a regional finalist at AMD Slingshot.
 
-<img src="assets/footer.jpg" alt="Palm trees along a beach boulevard at sunset." width="100%">
+<img src="assets/footer-v2.jpg" alt="Palm trees along a beach boulevard at sunset." width="100%">
 
 <p align="center"><a href="https://ggshikhar.xyz">ggshikhar.xyz</a> · <a href="https://www.linkedin.com/in/shikharshahi/">LinkedIn</a></p>
