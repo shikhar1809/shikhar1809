@@ -18,7 +18,7 @@ I build AI products end to end, and I'm going deep on backend: Python, SQL, Fast
 
 ## 🎬 Backstory
 
-<img src="assets/backstory.jpg" alt="Shikhar riding in the open door of a blue-and-white helicopter over a sunny coastal city, in a game-art style." width="100%">
+<img src="assets/backstory.jpg" alt="Shikhar riding in the open door of a blue-and-white helicopter over a sunny coastal city, in a game-art style." width="45%" align="right">
 
 My mother nearly had a cardiac arrest. We called an ambulance, and it never came. A neighbour who happened to be home, and my father driving her to hospital himself, saved her. After that, building stopped being a hobby. I wanted to make things that work when it counts, and that became EmergencyOS.
 
@@ -33,6 +33,8 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
 **Who I am:** a Data Science student in Lucknow who takes a real problem from the first conversation to a live product, and tells you honestly how well it works.
 
 **Where I'm headed:** an AI product engineer who owns the whole loop. That means talking to users, deciding what not to build, building the backend myself, and proving it works with evals. My next step is an AI backend internship, and I'm studying for it every day until June 2027.
+
+<br clear="right">
 
 <img src="assets/divider.jpg" alt="" width="100%">
 
