@@ -16,6 +16,20 @@ I build AI products end to end, and I'm going deep on backend: Python, SQL, Fast
 
 <img src="assets/divider.jpg" alt="" width="100%">
 
+## 🎬 Backstory
+
+My mother nearly had a cardiac arrest. We called an ambulance, and it never came. A neighbour who happened to be home, and my father driving her to hospital himself, saved her. After that, building stopped being a hobby. I wanted to make things that work when it counts, and that became EmergencyOS.
+
+Since then I've won 11 hackathons with my team, Afterburners. This is why I think I fit AI product and engineering roles:
+
+- **I start with the person, not the model.** Parcha began with a grandmother who can't read her prescription, so taking a dose is one strip photo and one button. If a step can be a question to a person instead of a guess by a model, it's a question.
+- **I measure, and I say when it fails.** UrbanOS's routing eval failed: 8 of 11 correct, against a 0.80 target. I traced all 3 misses to one department mix-up instead of hiding the score.
+- **I build the parts that keep AI safe:** guardrails, an LLM judge with a safe fallback, and a Gemini-to-Groq failover I tested by breaking Gemini on purpose.
+- **I work well with people.** I organise a 2,500-member developer community, I've trained 1,000+ rural students in AI, and I've pitched to juries from IIT Kanpur to IndiaAI × Meta.
+- **I'm honest about the gap.** AI tools let me ship fast. Now I'm learning backend properly, with Python, SQL, FastAPI and evals, on [a public roadmap](https://ggshikhar.xyz/myroadmap), so I can own everything I ship.
+
+<img src="assets/divider.jpg" alt="" width="100%">
+
 ## 📟 Current mission
 
 <img src="assets/portrait.jpg" alt="Shikhar sitting on a rock under a starry sky with a rifle and stacks of cash, in a game-art style." width="260" align="right">
