@@ -18,6 +18,8 @@ I build AI products end to end, and I'm going deep on backend: Python, SQL, Fast
 
 ## 🎬 Backstory
 
+<img src="assets/backstory.jpg" alt="Shikhar riding in the open door of a blue-and-white helicopter over a sunny coastal city, in a game-art style." width="100%">
+
 My mother nearly had a cardiac arrest. We called an ambulance, and it never came. A neighbour who happened to be home, and my father driving her to hospital himself, saved her. After that, building stopped being a hobby. I wanted to make things that work when it counts, and that became EmergencyOS.
 
 Since then I've won 11 hackathons with my team, Afterburners. This is why I think I fit AI product and engineering roles:
