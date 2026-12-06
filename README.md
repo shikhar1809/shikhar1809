@@ -14,7 +14,7 @@
 
 I build AI products end to end, and I'm going deep on backend: Python, SQL, FastAPI and evals. I study Data Science at AKTU, Lucknow, and I've won 11 hackathons with my team, Afterburners.
 
-<img src="assets/divider-water.jpg" alt="" width="100%">
+<img src="assets/divider-water-thin.jpg" alt="" width="100%">
 
 ## 🎬 Backstory
 
@@ -36,7 +36,7 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
 
 <br clear="right">
 
-<img src="assets/divider-water.jpg" alt="" width="100%">
+<img src="assets/divider-water-thin.jpg" alt="" width="100%">
 
 ## 📟 Current mission
 
@@ -49,7 +49,7 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
 
 <br clear="right">
 
-<img src="assets/divider-water.jpg" alt="" width="100%">
+<img src="assets/divider-water-thin.jpg" alt="" width="100%">
 
 ## 🔫 Pickups
 
@@ -68,7 +68,7 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
   </tr>
 </table>
 
-<img src="assets/divider-water.jpg" alt="" width="100%">
+<img src="assets/divider-water-thin.jpg" alt="" width="100%">
 
 ## 🌴 Missions complete
 
@@ -92,7 +92,7 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
 
 Read the full stories in [my case studies](https://ggshikhar.xyz/casestudies), or see more on [my products page](https://ggshikhar.xyz/myproducts).
 
-<img src="assets/divider-water.jpg" alt="" width="100%">
+<img src="assets/divider-water-thin.jpg" alt="" width="100%">
 
 ## ⭐ Wanted level
 
