@@ -62,7 +62,7 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
     <td align="center"><img src="assets/s-sql-v3.png" alt="" width="96"><br><b>SQL + PostgreSQL</b></td>
     <td align="center"><img src="assets/s-fastapi-v3.png" alt="" width="96"><br><b>FastAPI</b></td>
     <td align="center"><img src="assets/s-evals-v3.png" alt="" width="96"><br><b>LLM evals</b></td>
-    <td rowspan="2" align="center"><img src="assets/portrait-v2.jpg" alt="Shikhar sitting on a rock under a starry sky with a rifle and stacks of cash, in a game-art style." width="300"></td>
+    <td rowspan="2" align="center"><img src="assets/stairs.jpg" alt="Shikhar sitting on a red-carpeted staircase with a rifle, in a retro game-art style." width="300"></td>
   </tr>
   <tr>
     <td align="center"><img src="assets/s-guardrails-v3.png" alt="" width="96"><br><b>Guardrails</b></td>
