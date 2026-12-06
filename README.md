@@ -51,7 +51,7 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
 
 <img src="assets/divider-palms.jpg" alt="" width="100%">
 
-## 🔫 Pickups
+## 🔫 Loadout
 
 <table>
   <tr>
