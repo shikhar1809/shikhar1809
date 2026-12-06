@@ -1,5 +1,75 @@
-![Shikhar Shahi's developer notebook. I build AI products and web apps for real-world problems. UrbanOS organizes citizen requests, EmergencyOS coordinates emergency response, and Tulo helps people find verified rentals in Lucknow.](assets/developer-notebook.png)
+<a href="https://ggshikhar.xyz"><img src="assets/banner.jpg" alt="Shikhar Shahi, AI Product Engineer: a neon magenta CRT portrait with a pixel-font name." width="100%"></a>
 
-**Project repositories** · [UrbanOS](https://github.com/shikhar1809/UrbanOS_Google_Community_Builder_Hackathon) · [EmergencyOS](https://github.com/shikhar1809/EmergencyOS_Google_Solution_Challenge) · [Tulo](https://github.com/shikhar1809/Tulo_APL)
+<p align="center">
+  <a href="https://ggshikhar.xyz"><img src="https://img.shields.io/badge/ggshikhar.xyz-B000FF?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://ggshikhar.xyz/resume.pdf"><img src="https://img.shields.io/badge/Résumé-E040FB?style=for-the-badge" alt="Résumé"></a>
+  <a href="https://www.linkedin.com/in/shikharshahi/"><img src="https://img.shields.io/badge/LinkedIn-B000FF?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://ggshikhar.xyz/myroadmap"><img src="https://img.shields.io/badge/My_Roadmap-E040FB?style=for-the-badge" alt="My roadmap"></a>
+</p>
 
-[Portfolio](https://ggshikhar.xyz/) · [LinkedIn](https://www.linkedin.com/in/shikharshahi/) · [More projects](https://github.com/shikhar1809?tab=repositories)
+<img src="assets/hud.jpg" alt="Game HUD: 11 hackathon wins, wanted level at five stars." width="100%">
+
+I build AI products end to end, and I'm going deep on backend: Python, SQL, FastAPI and evals. I study Data Science at AKTU, Lucknow, and I've won 11 hackathons with my team, Afterburners.
+
+<img src="assets/divider.jpg" alt="" width="100%">
+
+## 📟 Current mission
+
+- **Young Innovator in Residence × Microsoft** at 1M1B
+- **Organizer, GDG On Campus SRMCEM**, a developer community of 2,500+ members
+- **Learning in public**: Python, SQL, FastAPI, RAG and evals, following [my roadmap](https://ggshikhar.xyz/myroadmap)
+
+<img src="assets/divider.jpg" alt="" width="100%">
+
+## 🔫 Pickups
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/s-python.jpg" alt="" width="96"><br><b>Python</b></td>
+    <td align="center"><img src="assets/s-sql.jpg" alt="" width="96"><br><b>SQL + PostgreSQL</b></td>
+    <td align="center"><img src="assets/s-fastapi.jpg" alt="" width="96"><br><b>FastAPI</b></td>
+    <td align="center"><img src="assets/s-evals.jpg" alt="" width="96"><br><b>LLM evals</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/s-guardrails.jpg" alt="" width="96"><br><b>Guardrails</b></td>
+    <td align="center"><img src="assets/s-llm.jpg" alt="" width="96"><br><b>Gemini + Groq</b></td>
+    <td align="center"><img src="assets/s-react.jpg" alt="" width="96"><br><b>React + TypeScript</b></td>
+    <td align="center"><img src="assets/s-product.jpg" alt="" width="96"><br><b>PRDs + roadmaps</b></td>
+  </tr>
+</table>
+
+<img src="assets/divider.jpg" alt="" width="100%">
+
+## 🌴 Missions complete
+
+<p>
+  <a href="https://urbanos.web.app"><img src="assets/p-urbanos.jpg" alt="UrbanOS: 2nd place at Unleash LLM 2.0. Civic AI triage on WhatsApp." width="32%"></a>
+  <a href="https://parcha.web.app"><img src="assets/p-parcha.jpg" alt="Parcha: award at Spark-O-Fest 2.0. Family medicine-strip checks." width="32%"></a>
+  <a href="https://metafor-aviniya.web.app"><img src="assets/p-metafor.jpg" alt="MetaFOR: won Avinya 2K26 at IIT Kanpur. Hindi and Hinglish AI tutor." width="32%"></a>
+  <a href="https://deetwin.web.app"><img src="assets/p-deetwin.jpg" alt="Deetwin: CDSL Reimagine 2.0. A demat account as a world you know." width="32%"></a>
+  <a href="https://focusoslive.web.app"><img src="assets/p-focusos.jpg" alt="FocusOS: an offline Windows focus app." width="32%"></a>
+  <a href="https://swachhos.vercel.app"><img src="assets/p-swachhos.jpg" alt="SwachhOS: ranked 2nd in the 1M1B × Microsoft internship batch." width="32%"></a>
+</p>
+
+| Mission | What it does | Reward |
+| --- | --- | --- |
+| [UrbanOS](https://github.com/shikhar1809/UrbanOS_Google_Community_Builder_Hackathon) | Turns WhatsApp reports, in citizens' own languages, into a live AI priority map for officials | 2nd, Unleash LLM 2.0 (IndiaAI × Meta) |
+| [Parcha](https://parcha.web.app) | One strip photo and one button: offline medicine checks with on-device OCR | Award, Spark-O-Fest 2.0 · DevFest Lucknow showcase |
+| [MetaFOR](https://github.com/shikhar1809/MetaFOR_IITK) | AI tutor that teaches with analogies first and tests by asking you to explain back, checked by an LLM judge with Groq failover | Won Avinya 2K26, IIT Kanpur |
+| [Deetwin](https://deetwin.web.app) | Gives a demat account a twin in a world people already know, in English, Hindi or Hinglish | CDSL Reimagine Ideathon 2.0 |
+| [FocusOS](https://focusoslive.web.app) | Offline focus app with no account and two 10-minute unlocks a session | Built from two PRD versions |
+| [SwachhOS](https://github.com/shikhar1809/SwachhOS_OpenAI_NasamteDev) | Takes reports over WhatsApp, checks photos with Gemini, merges duplicates and ranks priority on a hex grid | #2 in the 1M1B × Microsoft batch |
+
+More on [my products page](https://ggshikhar.xyz/myproducts).
+
+<img src="assets/divider.jpg" alt="" width="100%">
+
+## ⭐ Wanted level
+
+I've won **11 hackathons**, including Unleash LLM 2.0 (2nd place), the CDSL Ideathon, the Lenovo LEAP Hackathon, Avinya 2K26 at IIT Kanpur, GDG CodeRush 2.0, BBD CodeRush 2.0, HackBeyond 1.0, Nirmana 2.0 and Spark-O-Fest 2.0.
+
+I also placed #2 of 200+ teams in the SIH 2026 internal round, top 3 at Hack-E-Awadh and runner-up at GitHub Dev Days Lucknow, and I was a regional finalist at AMD Slingshot.
+
+<img src="assets/footer.jpg" alt="" width="100%">
+
+<p align="center"><a href="https://ggshikhar.xyz">ggshikhar.xyz</a> · <a href="https://www.linkedin.com/in/shikharshahi/">LinkedIn</a></p>
