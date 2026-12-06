@@ -34,7 +34,7 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
 
 **Where I'm headed:** an AI product engineer who owns the whole loop. That means talking to users, deciding what not to build, building the backend myself, and proving it works with evals. My next step is an AI backend internship, and I'm studying for it every day until June 2027.
 
-<br clear="right"><br>
+<br clear="right">
 
 <img src="assets/divider-water-thin.jpg" alt="" width="100%">
 
@@ -47,7 +47,7 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
 - **Learning in public**: Python, SQL, FastAPI, RAG and evals, following [my roadmap](https://ggshikhar.xyz/myroadmap)
 - **Case studies**: how I built UrbanOS, Parcha, EmergencyOS, Deetwin, India in Antarctica and MetaFOR, on [ggshikhar.xyz/casestudies](https://ggshikhar.xyz/casestudies)
 
-<br clear="right"><br>
+<br clear="right">
 
 <img src="assets/divider-water-thin.jpg" alt="" width="100%">
 
