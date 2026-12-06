@@ -28,6 +28,10 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
 - **I work well with people.** I organise a 2,500-member developer community, I've trained 1,000+ rural students in AI, and I've pitched to juries from IIT Kanpur to IndiaAI × Meta.
 - **I'm honest about the gap.** AI tools let me ship fast. Now I'm learning backend properly, with Python, SQL, FastAPI and evals, on [a public roadmap](https://ggshikhar.xyz/myroadmap), so I can own everything I ship.
 
+**Who I am:** a Data Science student in Lucknow who takes a real problem from the first conversation to a live product, and tells you honestly how well it works.
+
+**Where I'm headed:** an AI product engineer who owns the whole loop. That means talking to users, deciding what not to build, building the backend myself, and proving it works with evals. My next step is an AI backend internship, and I'm studying for it every day until June 2027.
+
 <img src="assets/divider.jpg" alt="" width="100%">
 
 ## 📟 Current mission
