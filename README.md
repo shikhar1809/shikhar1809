@@ -18,7 +18,7 @@ I build AI products end to end, and I'm going deep on backend: Python, SQL, Fast
 
 ## 📟 Current mission
 
-<img src="assets/portrait.jpg" alt="Shikhar sitting on a rock under a starry sky, illustrated." width="260" align="right">
+<img src="assets/portrait.jpg" alt="Shikhar sitting on a rock under a starry sky with a rifle and stacks of cash, in a game-art style." width="260" align="right">
 
 - **Young Innovator in Residence × Microsoft** at 1M1B
 - **Organizer, GDG On Campus SRMCEM**, a developer community of 2,500+ members
