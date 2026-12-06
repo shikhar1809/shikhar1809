@@ -40,14 +40,17 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
 
 ## 📟 Current mission
 
-<img src="assets/boat.jpg" alt="Shikhar driving a white speedboat across the sea, in a game-art style." width="260" align="right">
+<img src="assets/boat.jpg" alt="Shikhar driving a white speedboat across the sea, in a game-art style." width="260" align="left" hspace="16">
 
-- **Young Innovator in Residence × Microsoft** at 1M1B
-- **Organizer, GDG On Campus SRMCEM**, a developer community of 2,500+ members
-- **Learning in public**: Python, SQL, FastAPI, RAG and evals, following [my roadmap](https://ggshikhar.xyz/myroadmap)
-- **Case studies**: how I built UrbanOS, Parcha, EmergencyOS, Deetwin, India in Antarctica and MetaFOR, on [ggshikhar.xyz/casestudies](https://ggshikhar.xyz/casestudies)
+▸ **Young Innovator in Residence × Microsoft** at 1M1B
 
-<br clear="right">
+▸ **Organizer, GDG On Campus SRMCEM**, a developer community of 2,500+ members
+
+▸ **Learning in public**: Python, SQL, FastAPI, RAG and evals, following [my roadmap](https://ggshikhar.xyz/myroadmap)
+
+▸ **Case studies**: how I built UrbanOS, Parcha, EmergencyOS, Deetwin, India in Antarctica and MetaFOR, on [ggshikhar.xyz/casestudies](https://ggshikhar.xyz/casestudies)
+
+<br clear="left">
 
 <img src="assets/divider-palms.jpg" alt="" width="100%">
 
