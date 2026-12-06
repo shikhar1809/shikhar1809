@@ -55,16 +55,16 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
 
 <table>
   <tr>
-    <td align="center"><img src="assets/s-python-v2.jpg" alt="" width="96"><br><b>Python</b></td>
-    <td align="center"><img src="assets/s-sql-v2.jpg" alt="" width="96"><br><b>SQL + PostgreSQL</b></td>
-    <td align="center"><img src="assets/s-fastapi-v2.jpg" alt="" width="96"><br><b>FastAPI</b></td>
-    <td align="center"><img src="assets/s-evals-v2.jpg" alt="" width="96"><br><b>LLM evals</b></td>
+    <td align="center"><img src="assets/s-python-v3.png" alt="" width="96"><br><b>Python</b></td>
+    <td align="center"><img src="assets/s-sql-v3.png" alt="" width="96"><br><b>SQL + PostgreSQL</b></td>
+    <td align="center"><img src="assets/s-fastapi-v3.png" alt="" width="96"><br><b>FastAPI</b></td>
+    <td align="center"><img src="assets/s-evals-v3.png" alt="" width="96"><br><b>LLM evals</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/s-guardrails-v2.jpg" alt="" width="96"><br><b>Guardrails</b></td>
-    <td align="center"><img src="assets/s-llm-v2.jpg" alt="" width="96"><br><b>Gemini + Groq</b></td>
-    <td align="center"><img src="assets/s-react-v2.jpg" alt="" width="96"><br><b>React + TypeScript</b></td>
-    <td align="center"><img src="assets/s-product-v2.jpg" alt="" width="96"><br><b>PRDs + roadmaps</b></td>
+    <td align="center"><img src="assets/s-guardrails-v3.png" alt="" width="96"><br><b>Guardrails</b></td>
+    <td align="center"><img src="assets/s-llm-v3.png" alt="" width="96"><br><b>Gemini + Groq</b></td>
+    <td align="center"><img src="assets/s-react-v3.png" alt="" width="96"><br><b>React + TypeScript</b></td>
+    <td align="center"><img src="assets/s-product-v3.png" alt="" width="96"><br><b>PRDs + roadmaps</b></td>
   </tr>
 </table>
 
