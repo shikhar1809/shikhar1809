@@ -1,10 +1,13 @@
-<a href="https://ggshikhar.xyz"><img src="assets/banner.jpg" alt="Shikhar Shahi, AI Product Engineer: a neon magenta CRT portrait with a pixel-font name." width="100%"></a>
+<a href="https://ggshikhar.xyz"><img src="assets/banner.jpg" alt="Shikhar Shahi, AI Product Engineer: an illustrated portrait over a sunset beach boulevard." width="100%"></a>
+
+<img src="assets/blimp.svg" alt="An airship reading Shikhar Shahi, with a banner saying AI Product Engineer, drifting across the sky." width="100%">
 
 <p align="center">
-  <a href="https://ggshikhar.xyz"><img src="https://img.shields.io/badge/ggshikhar.xyz-B000FF?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://ggshikhar.xyz/resume.pdf"><img src="https://img.shields.io/badge/Résumé-E040FB?style=for-the-badge" alt="Résumé"></a>
-  <a href="https://www.linkedin.com/in/shikharshahi/"><img src="https://img.shields.io/badge/LinkedIn-B000FF?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://ggshikhar.xyz/myroadmap"><img src="https://img.shields.io/badge/My_Roadmap-E040FB?style=for-the-badge" alt="My roadmap"></a>
+  <a href="https://ggshikhar.xyz"><img src="https://img.shields.io/badge/ggshikhar.xyz-FF4F8B?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://ggshikhar.xyz/resume.pdf"><img src="https://img.shields.io/badge/Résumé-1FB5A8?style=for-the-badge" alt="Résumé"></a>
+  <a href="https://ggshikhar.xyz/casestudies"><img src="https://img.shields.io/badge/Case_studies-FF4F8B?style=for-the-badge" alt="Case studies"></a>
+  <a href="https://www.linkedin.com/in/shikharshahi/"><img src="https://img.shields.io/badge/LinkedIn-1FB5A8?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://ggshikhar.xyz/myroadmap"><img src="https://img.shields.io/badge/My_Roadmap-FF4F8B?style=for-the-badge" alt="My roadmap"></a>
 </p>
 
 <img src="assets/hud.jpg" alt="Game HUD: 11 hackathon wins, wanted level at five stars." width="100%">
@@ -15,9 +18,14 @@ I build AI products end to end, and I'm going deep on backend: Python, SQL, Fast
 
 ## 📟 Current mission
 
+<img src="assets/portrait.jpg" alt="Shikhar sitting on a rock under a starry sky, illustrated." width="260" align="right">
+
 - **Young Innovator in Residence × Microsoft** at 1M1B
 - **Organizer, GDG On Campus SRMCEM**, a developer community of 2,500+ members
 - **Learning in public**: Python, SQL, FastAPI, RAG and evals, following [my roadmap](https://ggshikhar.xyz/myroadmap)
+- **Case studies**: how I built UrbanOS, Parcha, EmergencyOS, Deetwin, India in Antarctica and MetaFOR, on [ggshikhar.xyz/casestudies](https://ggshikhar.xyz/casestudies)
+
+<br clear="right">
 
 <img src="assets/divider.jpg" alt="" width="100%">
 
@@ -60,7 +68,7 @@ I build AI products end to end, and I'm going deep on backend: Python, SQL, Fast
 | [FocusOS](https://focusoslive.web.app) | Offline focus app with no account and two 10-minute unlocks a session | Built from two PRD versions |
 | [SwachhOS](https://github.com/shikhar1809/SwachhOS_OpenAI_NasamteDev) | Takes reports over WhatsApp, checks photos with Gemini, merges duplicates and ranks priority on a hex grid | #2 in the 1M1B × Microsoft batch |
 
-More on [my products page](https://ggshikhar.xyz/myproducts).
+Read the full stories in [my case studies](https://ggshikhar.xyz/casestudies), or see more on [my products page](https://ggshikhar.xyz/myproducts).
 
 <img src="assets/divider.jpg" alt="" width="100%">
 
