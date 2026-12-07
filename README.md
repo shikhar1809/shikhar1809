@@ -76,23 +76,17 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
 
 ## 🌴 Missions complete
 
-<p>
-  <a href="https://urbanos.web.app"><img src="assets/p-urbanos-v2.jpg" alt="UrbanOS: 2nd place at Unleash LLM 2.0. Civic AI triage on WhatsApp." width="32%"></a>
-  <a href="https://parcha.web.app"><img src="assets/p-parcha-v2.jpg" alt="Parcha: award at Spark-O-Fest 2.0. Family medicine-strip checks." width="32%"></a>
-  <a href="https://metafor-aviniya.web.app"><img src="assets/p-metafor-v2.jpg" alt="MetaFOR: won Avinya 2K26 at IIT Kanpur. Hindi and Hinglish AI tutor." width="32%"></a>
-  <a href="https://deetwin.web.app"><img src="assets/p-deetwin-v2.jpg" alt="Deetwin: CDSL Reimagine 2.0. A demat account as a world you know." width="32%"></a>
-  <a href="https://focusoslive.web.app"><img src="assets/p-focusos-v2.jpg" alt="FocusOS: an offline Windows focus app." width="32%"></a>
-  <a href="https://swachhos.vercel.app"><img src="assets/p-swachhos-v2.jpg" alt="SwachhOS: ranked 2nd in the 1M1B × Microsoft internship batch." width="32%"></a>
-</p>
+▸ **[UrbanOS](https://urbanos.web.app)** · **MISSION PASSED!** RESPECT +
 
-| Mission | What it does | Reward |
-| --- | --- | --- |
-| [UrbanOS](https://github.com/shikhar1809/UrbanOS_Google_Community_Builder_Hackathon) | Turns WhatsApp reports, in citizens' own languages, into a live AI priority map for officials | 2nd, Unleash LLM 2.0 (IndiaAI × Meta) |
-| [Parcha](https://parcha.web.app) | One strip photo and one button: offline medicine checks with on-device OCR | Award, Spark-O-Fest 2.0 · DevFest Lucknow showcase |
-| [MetaFOR](https://github.com/shikhar1809/MetaFOR_IITK) | AI tutor that teaches with analogies first and tests by asking you to explain back, checked by an LLM judge with Groq failover | Won Avinya 2K26, IIT Kanpur |
-| [Deetwin](https://deetwin.web.app) | Gives a demat account a twin in a world people already know, in English, Hindi or Hinglish | CDSL Reimagine Ideathon 2.0 |
-| [FocusOS](https://focusoslive.web.app) | Offline focus app with no account and two 10-minute unlocks a session | Built from two PRD versions |
-| [SwachhOS](https://github.com/shikhar1809/SwachhOS_OpenAI_NasamteDev) | Takes reports over WhatsApp, checks photos with Gemini, merges duplicates and ranks priority on a hex grid | #2 in the 1M1B × Microsoft batch |
+▸ **[Parcha](https://parcha.web.app)** · **MISSION PASSED!** RESPECT +
+
+▸ **[MetaFOR](https://metafor-aviniya.web.app)** · **MISSION PASSED!** RESPECT +
+
+▸ **[EmergencyOS](https://emergencyos-main.web.app)** · **MISSION PASSED!** RESPECT +
+
+▸ **[Deetwin](https://deetwin.web.app)** · **MISSION PASSED!** RESPECT +
+
+▸ **[FocusOS](https://focusoslive.web.app)** · **MISSION PASSED!** RESPECT +
 
 Read the full stories in [my case studies](https://ggshikhar.xyz/casestudies), or see more on [my products page](https://ggshikhar.xyz/myproducts).
 
