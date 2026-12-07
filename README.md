@@ -18,21 +18,11 @@ I build AI products end to end, and I'm going deep on backend: Python, SQL, Fast
 
 ## 🎬 Backstory
 
-<img src="assets/backstory-v2.jpg" alt="Shikhar riding in the open door of a blue-and-white helicopter over a sunny coastal city, in a game-art style." width="45%" align="right">
+<img src="assets/backstory-v2.jpg" alt="Shikhar riding in the open door of a blue-and-white helicopter over a sunny coastal city, in a game-art style." width="35%" align="right">
 
-My mother nearly had a cardiac arrest. We called an ambulance, and it never came. A neighbour who happened to be home, and my father driving her to hospital himself, saved her. After that, building stopped being a hobby. I wanted to make things that work when it counts, and that became EmergencyOS.
+I started coding, but I didn't have much interest in it. Then, in my second year of college, Google Antigravity came out. I started vibe coding, and I've been winning hackathons ever since: 11 so far, with my team, Afterburners.
 
-Since then I've won 11 hackathons with my team, Afterburners. This is why I think I fit AI product and engineering roles:
-
-- **I start with the person, not the model.** Parcha began with a grandmother who can't read her prescription, so taking a dose is one strip photo and one button. If a step can be a question to a person instead of a guess by a model, it's a question.
-- **I measure, and I say when it fails.** UrbanOS's routing eval failed: 8 of 11 correct, against a 0.80 target. I traced all 3 misses to one department mix-up instead of hiding the score.
-- **I build the parts that keep AI safe:** guardrails, an LLM judge with a safe fallback, and a Gemini-to-Groq failover I tested by breaking Gemini on purpose.
-- **I work well with people.** I organise a 2,500-member developer community, I've trained 1,000+ rural students in AI, and I've pitched to juries from IIT Kanpur to IndiaAI × Meta.
-- **I'm honest about the gap.** AI tools let me ship fast. Now I'm learning backend properly, with Python, SQL, FastAPI and evals, on [a public roadmap](https://ggshikhar.xyz/myroadmap), so I can own everything I ship.
-
-**Who I am:** a Data Science student in Lucknow who takes a real problem from the first conversation to a live product, and tells you honestly how well it works.
-
-**Where I'm headed:** an AI product engineer who owns the whole loop. That means talking to users, deciding what not to build, building the backend myself, and proving it works with evals. My next step is an AI backend internship, and I'm studying for it every day until June 2027.
+I'm really good at vibe coding, but I've hit a ceiling. To make better products, I need to know how things actually work. So now I'm going deep on backend, DSA and core CS topics, so I can build properly and prompt AI better. I'm following [my roadmap](https://ggshikhar.xyz/myroadmap).
 
 <br clear="right">
 
