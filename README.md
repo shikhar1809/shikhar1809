@@ -76,17 +76,14 @@ Since then I've won 11 hackathons with my team, Afterburners. This is why I thin
 
 ## 🌴 Missions complete
 
-▸ **[UrbanOS](https://urbanos.web.app)** · **MISSION PASSED!** RESPECT +
-
-▸ **[Parcha](https://parcha.web.app)** · **MISSION PASSED!** RESPECT +
-
-▸ **[MetaFOR](https://metafor-aviniya.web.app)** · **MISSION PASSED!** RESPECT +
-
-▸ **[EmergencyOS](https://emergencyos-main.web.app)** · **MISSION PASSED!** RESPECT +
-
-▸ **[Deetwin](https://deetwin.web.app)** · **MISSION PASSED!** RESPECT +
-
-▸ **[FocusOS](https://focusoslive.web.app)** · **MISSION PASSED!** RESPECT +
+<p align="center">
+  <a href="https://urbanos.web.app"><img src="assets/mp-urbanos.png" alt="UrbanOS: Mission passed! Respect +" width="49%"></a>
+  <a href="https://parcha.web.app"><img src="assets/mp-parcha.png" alt="Parcha: Mission passed! Respect ++" width="49%"></a>
+  <a href="https://metafor-aviniya.web.app"><img src="assets/mp-metafor.png" alt="MetaFOR: Mission passed! Respect +" width="49%"></a>
+  <a href="https://emergencyos-main.web.app"><img src="assets/mp-emergencyos.png" alt="EmergencyOS: Mission passed! Respect ++" width="49%"></a>
+  <a href="https://deetwin.web.app"><img src="assets/mp-deetwin.png" alt="Deetwin: Mission passed! Respect +" width="49%"></a>
+  <a href="https://focusoslive.web.app"><img src="assets/mp-focusos.png" alt="FocusOS: Mission passed! Respect +" width="49%"></a>
+</p>
 
 Read the full stories in [my case studies](https://ggshikhar.xyz/casestudies), or see more on [my products page](https://ggshikhar.xyz/myproducts).
 
