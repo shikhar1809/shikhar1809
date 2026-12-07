@@ -20,7 +20,9 @@ I build AI products end to end, and I'm going deep on backend: Python, SQL, Fast
 
 <img src="assets/backstory-v2.jpg" alt="Shikhar riding in the open door of a blue-and-white helicopter over a sunny coastal city, in a game-art style." width="35%" align="right">
 
-I started coding, but I didn't have much interest in it. Then, in my second year of college, Google Antigravity came out. I started vibe coding, and I've been winning hackathons ever since: 11 so far, with my team, Afterburners.
+Before any of this, I was a full-time gamer. I played all day, which is where this whole theme comes from. I'd tried coding, but it never interested me. Then, in my second year of college, Google Antigravity came out. I started vibe coding, and I've been winning hackathons ever since: 11 so far, with my team, Afterburners.
+
+So I doubled down. Then my mother had a serious health scare, and that added fuel to the fire. Now I'm moving four times faster than before.
 
 I'm really good at vibe coding, but I've hit a ceiling. To make better products, I need to know how things actually work. So now I'm going deep on backend, DSA and core CS topics, so I can build properly and prompt AI better. I'm following [my roadmap](https://ggshikhar.xyz/myroadmap).
 
