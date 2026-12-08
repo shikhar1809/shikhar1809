@@ -77,7 +77,7 @@ I'm really good at vibe coding, but I've hit a ceiling. To make better products,
   <a href="https://focusoslive.web.app"><img src="assets/mp-focusos.png" alt="FocusOS: Mission passed! Respect +" width="49%"></a>
 </p>
 
-Read the full stories in [my case studies](https://ggshikhar.xyz/casestudies), or see more on [my products page](https://ggshikhar.xyz/myproducts).
+Read the full stories in [my case studies](https://ggshikhar.xyz/casestudies), or see more on [my live projects page](https://ggshikhar.xyz/liveprojects).
 
 <img src="assets/divider-palms.jpg" alt="" width="100%">
 
