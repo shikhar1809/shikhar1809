@@ -36,7 +36,7 @@ I'm really good at vibe coding, but I've hit a ceiling. To make better products,
 
 ▸ **Young Innovator in Residence × Microsoft** at 1M1B
 
-▸ **Organizer, GDG On Campus SRMCEM**, a developer community of 2,500+ members
+▸ **Organizer, GDG On Campus SRMCEM**, a developer community of 2,500+ members. I built our website, [gdgsrmcem.tech](https://gdgsrmcem.tech)
 
 ▸ **Learning in public**: Python, SQL, FastAPI, RAG and evals, following [my roadmap](https://ggshikhar.xyz/myroadmap)
 
