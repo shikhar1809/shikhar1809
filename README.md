@@ -70,7 +70,7 @@ I'm really good at vibe coding, but I've hit a ceiling. To make better products,
 
 <p align="center">
   <a href="https://urbanos.web.app"><img src="assets/mp-urbanos.png" alt="UrbanOS: Mission passed! Respect +" width="49%"></a>
-  <a href="https://parcha.web.app"><img src="assets/mp-parcha.png" alt="Parcha: Mission passed! Respect ++" width="49%"></a>
+  <a href="https://parchacare.com"><img src="assets/mp-parcha.png" alt="Parcha: Mission passed! Respect ++" width="49%"></a>
   <a href="https://metafor-aviniya.web.app"><img src="assets/mp-metafor.png" alt="MetaFOR: Mission passed! Respect +" width="49%"></a>
   <a href="https://emergencyos-main.web.app"><img src="assets/mp-emergencyos.png" alt="EmergencyOS: Mission passed! Respect ++" width="49%"></a>
   <a href="https://deetwin.web.app"><img src="assets/mp-deetwin.png" alt="Deetwin: Mission passed! Respect +" width="49%"></a>
